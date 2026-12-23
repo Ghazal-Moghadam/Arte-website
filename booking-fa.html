@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARTÉ | آرتِه — رزرو نوبت و ثبت درخواست</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+
+
+<link href="CSS/style.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Header / Navigation -->
+<header class="site-header" class="sticky top-0 z-50 bg-surface border-b border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+<a class="inline-flex items-center gap-gutter-sm shrink-0" href="index-fa.html">
+<div class="bg-primary border border-outline rounded-sm px-3 py-1.5 flex flex-col items-center justify-center">
+<span class="font-brand text-title-lg tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary opacity-90" data-design-text-token="label-sm">مرکز هنر و خلاقیت</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+</a>
+<nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="index-fa.html">
+<span data-design-text-token="label-lg">صفحه اصلی</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="services-fa.html">
+<span data-design-text-token="label-lg">خدمات ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="index-fa.html#about">
+<span data-design-text-token="label-lg">درباره ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="index-fa.html#team">
+<span data-design-text-token="label-lg">تیم ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="index-fa.html#blog">
+<span data-design-text-token="label-lg">بلاگ</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="index-fa.html#faq">
+<span data-design-text-token="label-lg">سؤالات متداول</span>
+</a>
+</nav>
+<div class="flex items-center gap-gutter-md shrink-0">
+<div aria-label="انتخاب زبان" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container p-1">
+<span class="font-label text-label-sm bg-primary text-on-primary rounded-full px-2.5 py-1" data-design-text-token="label-sm">فا</span>
+<a class="font-label text-label-sm text-on-surface-variant hover:text-on-surface rounded-full px-2.5 py-1 transition-colors duration-state-change" href="booking-en.html">
+<span data-design-text-token="label-sm">EN</span>
+</a>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-2 hover:bg-on-surface transition-colors duration-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="login-fa.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ورود / ثبت نام</span>
+</a>
+<details class="lg:hidden relative">
+<summary aria-label="منو" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline hover:border-secondary cursor-pointer list-none">
+<i aria-hidden="true" class="fa-solid fa-bars fa-icon"></i>
+</summary>
+<div class="absolute left-0 mt-gutter-sm w-60 bg-surface-container border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm z-50">
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="index-fa.html">صفحه اصلی</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="services-fa.html">خدمات ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="index-fa.html#about">درباره ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="index-fa.html#team">تیم ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="index-fa.html#blog">بلاگ</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="index-fa.html#faq">سؤالات متداول</a>
+<a class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-lg" href="login-fa.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span>ورود / ثبت نام</span>
+</a>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main class="flex-1 py-section bg-surface-container-low">
+<div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<!-- Page Header -->
+<div class="flex flex-col items-center text-center gap-gutter-sm">
+<span class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">پذیرش و برنامه‌ریزی جلسات</span>
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+          رزرو نوبت و ثبت درخواست
+        </h1>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          برای شروع تجربه هنری خود، فرم زیر را تکمیل کنید.
+        </p>
+</div>
+<!-- RTL Booking Form Card -->
+<div class="bg-surface-container border border-outline rounded-md p-gutter-lg md:p-gutter-xl">
+<form action="#booking-submitted" class="flex flex-col gap-gutter-lg" method="get">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<!-- Full Name (Required) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="full-name">
+<span>نام و نام خانوادگی</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="full-name" name="fullName" placeholder="مثال: سارا محمدی" required="" type="text"/>
+</div>
+<!-- Phone Number (Required) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="phone">
+<span>شماره تماس</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<input
+    class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface text-right placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change"
+    dir="ltr"
+    id="phone"
+    name="phone"
+    placeholder="09120000000"
+    required
+    type="tel"
+    inputmode="numeric"
+    pattern="[0-9]+"
+    title="لطفاً فقط از اعداد انگلیسی استفاده کنید."
+/>
+</div>
+<!-- Email (Required) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="email">
+<span>ایمیل</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface text-right placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" dir="ltr" id="email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+<!-- Service Selection (Required) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="service">
+<span>انتخاب نوع خدمت</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<select class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="service" name="service" required="">
+<option disabled="" selected="" value="">لطفاً یک دوره را انتخاب کنید</option>
+<option value="visual-arts">هنرهای تجسمی</option>
+<option value="sculpture">مجسمه‌سازی و صنایع دستی</option>
+<option value="digital-art">هنرهای دیجیتال</option>
+<option value="art-academy">آکادمی هنر</option>
+</select>
+</div>
+<!-- Instructor Selection (Optional) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="instructor">
+<span>انتخاب متخصص</span>
+<span class="text-on-surface-variant text-label-sm">(اختیاری)</span>
+</label>
+<select class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="instructor" name="instructor">
+<option value="">بدون اولویت — انتخاب توسط آرتِه</option>
+<option value="farhadi">داریوش فرهادی (استاد نقاشی و طراحی)</option>
+<option value="karimi">مهسا کریمی (مدرس هنرهای دیجیتال)</option>
+<option value="rastegar">کیوان رستگار (متخصص مجسمه‌سازی)</option>
+</select>
+</div>
+<!-- Date & Time (Required) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="date">
+<span>انتخاب تاریخ</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="date" name="date" required="" type="date"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="time">
+<span>انتخاب ساعت</span>
+<span class="text-secondary text-label-sm">* الزامی</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="time" name="time" required="" type="time"/>
+</div>
+</div>
+</div>
+<!-- Additional Notes (Optional) -->
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="notes">
+<span>توضیحات تکمیلی</span>
+<span class="text-on-surface-variant text-label-sm">(اختیاری)</span>
+</label>
+<textarea class="w-full rounded bg-surface border border-outline-variant p-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="notes" name="notes" placeholder="سطح تجربه قبلی، علاقه‌مندی‌ها یا زمان‌های ترجیحی خود را بنویسید..." rows="4"></textarea>
+</div>
+<!-- Submit Button -->
+<div class="pt-gutter-xs flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">
+              اطلاعات شما محرمانه باقی می‌ماند و صرفاً جهت هماهنگی جلسه استفاده می‌شود (فرم نمایشی آموزشی).
+            </p>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-3.5 border border-primary hover:bg-primary-container transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary shrink-0" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit">
+<i aria-hidden="true" class="fa-solid fa-circle-check fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ثبت درخواست رزرو</span>
+</button>
+</div>
+</form>
+<div id="booking-submitted" class="booking-success-message" role="status">درخواست نمایشی شما ثبت شد. این نسخه از سایت به سامانه رزرو متصل نیست.</div>
+
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline-variant">
+<div class="flex flex-col items-start gap-gutter-md">
+<div class="bg-primary border border-outline rounded-sm px-4 py-2 inline-flex flex-col items-center">
+<span class="font-brand text-headline-md tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary" data-design-text-token="label-sm">مرکز هنر و خلاقیت</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            مرکز هنر و خلاقیت معاصر؛ فضایی برای آموزش تخصصی، الهام و خلق آثار ماندگار.
+          </p>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">دسترسی سریع</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="index-fa.html">صفحه اصلی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="services-fa.html">خدمات ما</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="index-fa.html#about">درباره ما</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="index-fa.html#team">تیم ما</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">دوره‌ها و خدمات</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-fa.html">هنرهای تجسمی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-fa.html">مجسمه‌سازی و صنایع دستی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-fa.html">هنرهای دیجیتال</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-fa.html">آکادمی هنر</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">اطلاعات تماس (نمونه)</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-location-dot fa-icon"></i>
+<span class="font-body text-body-md">تهران، خیابان فرشته، پلاک ۲۴ (آدرس نمونه)</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-phone fa-icon"></i>
+<span class="font-body text-body-md" dir="ltr">021-2200-0000</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-envelope fa-icon"></i>
+<span class="font-body text-body-md" dir="ltr">info@arte-studio.example</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-variant">
+<p class="font-body text-en-body" data-design-text-token="en-body" dir="ltr">© 2026 ARTÉ. All Rights Reserved.</p>
+<p class="font-label text-label-sm" data-design-text-token="label-sm">طراحی‌شده برای مرکز هنر و خلاقیت آرتِه</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARTÉ — Art &amp; Creative Studio</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+
+
+<link href="CSS/style.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Header / Navigation -->
+<header class="site-header sticky top-0 z-50 bg-surface border-b border-outline"><div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+<!-- Brand Logo (Left in LTR) -->
+<a class="inline-flex items-center gap-gutter-sm shrink-0" href="#hero">
+<div class="bg-primary border border-outline rounded-sm px-3 py-1.5 flex flex-col items-center justify-center">
+<span class="font-brand text-title-lg tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary opacity-90" data-design-text-token="label-sm">ART &amp; CREATIVE STUDIO</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="font-label text-label-lg text-secondary border-b border-secondary pb-1 transition-colors duration-state-change" href="#hero">
+<span data-design-text-token="label-lg">Home</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="services-en.html">
+<span data-design-text-token="label-lg">Services</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#about">
+<span data-design-text-token="label-lg">About Us</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#team">
+<span data-design-text-token="label-lg">Our Team</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#blog">
+<span data-design-text-token="label-lg">Blog</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#faq">
+<span data-design-text-token="label-lg">FAQ</span>
+</a>
+</nav>
+<!-- Actions: Language Switcher & Login/Sign Up (Right in LTR) -->
+<div class="flex items-center gap-gutter-md shrink-0">
+<div aria-label="Language Switcher" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container p-1">
+<a class="font-label text-label-sm text-on-surface-variant hover:text-on-surface rounded-full px-2.5 py-1 transition-colors duration-state-change" href="index-fa.html">
+<span data-design-text-token="label-sm">فا</span>
+</a>
+<span class="font-label text-label-sm bg-primary text-on-primary rounded-full px-2.5 py-1" data-design-text-token="label-sm">EN</span>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-2 hover:bg-on-surface transition-colors duration-state-change" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="login-en.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Login / Sign Up</span>
+</a>
+<details class="lg:hidden relative">
+<summary aria-label="Menu" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline hover:border-secondary cursor-pointer list-none">
+<i aria-hidden="true" class="fa-solid fa-bars fa-icon"></i>
+</summary>
+<div class="absolute right-0 mt-gutter-sm w-60 bg-surface-container border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm z-50">
+<a class="font-label text-label-lg text-secondary py-1.5 border-b border-outline-variant" href="#hero">Home</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="services-en.html">Services</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#about">About Us</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#team">Our Team</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#blog">Blog</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#faq">FAQ</a>
+<a class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-lg" href="login-en.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span>Login / Sign Up</span>
+</a>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface border-b border-outline-variant" id="hero">
+<div class="relative min-h-[540px] lg:min-h-[620px] flex items-center">
+<img alt="ARTÉ contemporary art gallery with classical marble sculpture and framed paintings" class="absolute inset-0 w-full h-full object-cover object-center" src="Images/arte-hero - en.jpg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/85 to-surface/25"></div>
+<div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-page-margin py-section">
+<div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+<h1 class="font-brand text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg">
+              Where <span class="text-secondary">Art</span> Meets Imagination.
+            </h1>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl" data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg">
+              A contemporary art and creative center dedicated to mastery, inspiration, and transformative studio experiences.
+            </p>
+<div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+<a class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-3 border border-primary hover:bg-primary-container transition-colors duration-state-change" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="booking-en.html">
+<i aria-hidden="true" class="fa-solid fa-calendar-days fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Book an Appointment</span>
+</a>
+<a class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container text-on-surface px-gutter-xl py-3 border border-outline hover:border-secondary hover:bg-surface-container-high transition-colors duration-state-change" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="#about">
+<i aria-hidden="true" class="fa-solid fa-circle-info fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Learn More</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="bg-surface py-section" id="services">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            Our Services
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-en.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="Visual Arts Studio" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrCju_Ivs61NzgBlV9w6U0GDe5FLOnHUlWHoOj39eErku4iIhJ4vaacwoWaouj5kgYT5p_Sc94h0iy6QFoYN7a5qzgJG9vA9WFqvM_ppCLO3rCp4rBYrUtTataDH05CCcR4XLhuEra3YAoJAr9f-xrZWnkwdZzj5ILldM4bvTHh1p0cNcmz1rYsqR-G8iJMJCzEzKHDyBefBa1BiAf_OltkZ1-dSJuAuBCre6Pb9JvwRrG3Hu-yFuCS2atkvT6ow"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-palette fa-icon"></i>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Visual Arts</h3>
+<p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Painting, drawing, and fine illustration</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</div>
+</a>
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-en.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="Sculpture and Ceramics" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrDwXX2WRbFOawtRXpV1bv5pCqgxHH0fgCzSnMSGd4LpSv0yZJj7R15M9cM0W_UQVdMeoR0IcvvG3RAQpywHNC0XuTIxrn4R4136V8hFng0j00O51VafVfr42aZryMvpvcqzN28A5_FYwp0x0I35lWPckc1SgM-9rEyXgyfV6hLAj0t4gitxqqU_l2FjnYbj0AjH2UpcbtFDJvuEdbubaggb73JI4FPaCUUwLml0-gyPoHovRE6jNG_nsVHK6g"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-screwdriver-wrench fa-icon"></i>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Sculpture &amp; Crafts</h3>
+<p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Pottery, sculpture, and tactile craft</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</div>
+</a>
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-en.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="Digital Arts Workspace" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrCAfcgv0sTiO2mCCAfwFWHtkCjYBVbvQyCn1I8A50kefqgaF9UZMv9oTZd45eIoHFoJZH4XG9g2oSnoocwgNnP0SSePuObnYhHZbr2KOczkl5TcF3rzyBQzHXOj1gsQyCnkH6K7HOEaMFEbK-E8rgWZWiAqJLQMZlQRk2QbcIxxRPVt9f8c4XYOv6oPLt2Tf7hUikHorgmibGmo1qCIg5uu-MhL3wspsJ0zTliDH3lfzyBm2pJhzlWytdyam7n5"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-paintbrush fa-icon"></i>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Digital Arts</h3>
+<p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Graphic design, typography, and digital media</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</div>
+</a>
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-en.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="Art Academy Library" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrArNUiGajZLdFurU3_euJCg9bYF5tbmJ3yoYRLH3PXTQwkJs_3uKVY_XVEL9kqyu97FSZGCDOkg0hi_MWyJaUpS_sJdBDpAPI7WzD-3Kyo4rselwzc6F-Dsp9zXJNl12oiDJRpqIbg0ZCbTEXjCLZG4GBjOO-1xCoLBILxdR-pGoBdEpihw-08YxuW8488RlklSbSi-3e-jeaN8ASZGPxUwzF199w0Qod8bPIV5sJm7FgmQ1Ks2vU65yEpc5bk8"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-book-open fa-icon"></i>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Art Academy</h3>
+<p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">Art history, critique, and curated courses</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- About Us Section -->
+<section class="bg-surface-container-low border-y border-outline-variant py-section" id="about">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+<div class="flex items-center gap-gutter-md">
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              About ARTÉ
+            </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            ARTÉ is a sanctuary for discovering talent, nurturing creativity, and experiencing the boundless world of fine art. By uniting specialized instruction, hands-on atelier practice, and a contemporary perspective, we cultivate space for emerging and established artists alike.
+          </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-graduation-cap fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Specialized Training</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Structured academic curricula</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Creative Experience</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Tactile studio workshops</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-people-group fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Artist Mentorship</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Personal guidance from masters</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6">
+<div class="rounded-md overflow-hidden border border-outline bg-surface-container">
+  <div class="rounded-md overflow-hidden border border-outline bg-surface-container">
+    <img
+        alt="ARTÉ Atelier and Studio Interior"
+        class="w-full aspect-[4/3] object-cover studio-zoom"
+        src="https://lh3.googleusercontent.com/aida/ALJJyrAJbQhYrh6VuSnEdOgaV4CtBO4ZQA9QhJO5jrEUndMinFjVSrSH4ePnqdoNDuQ60H8a0AD83N0bnZA0gXyUsxCA8igxksVyU1PPRuPqNsDksq3p9Z-PbyHHIuxkpvNpUAVBKM9XsenYquoCt0afCjPtQDCzWsm-9htw4sf1eJjRNICCFpaSyf9gK9kG1RJPs9Wi7IbnUwh8hHfDr6JvwsHgX_P-lTVLnIdAJR4uV0A5Z-AgeLRH"
+    />
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Team Section -->
+<section class="bg-surface py-section" id="team">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            Our Artistic Team
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="Dariush Farhadi" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDUNJf-mJT6s_7xX3kLb9CmlxFT-gBofAICPUix_QED6TXpSeT7aN51e5-hB8cdJzESFJMJmJ2KD-tWwrlGOt40tV7h6ViioxnLo_DfAM2WsWdKK2A5mJoFMw3CFh_YQ26KJCgM8Dono4wcIIjROsWSt1aa0qkFrQM_pAMVT_DVybXgBP4VF23zBrbY-nEZFTQXRrqiwaKumiatfXtJwCijShHsckypXXtnMKQIyTkwlfN2ZLOc"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="site-header" class="flex flex-col gap-gutter-xs">
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Dariush Farhadi</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">Master of Painting &amp; Drawing</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Contemporary painter and figurative drawing instructor with over fifteen years of solo exhibitions and studio mentorship.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="Mahsa Karimi" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBzEL8G0OPUYH4MCAJ0jfU2UiL0WxuBX6rgdxa8hBD8EEEP-gfyHlv_dqbx8TU7t83gvBWfbKI1nqBA1kCiGlqw2BTn0Ei9237w7brikFRY7aY0P6IgS4_LBMRwbYI_8tSXd_jI6q-MVcvCyYNcO178ZCgoA8oUmVCuOelIkPgIF_GV1KfMRzIZjiSus7v2mi6oxKc7emIg1dUm1gmkmSbYoXJnKhhe2YMBH4DBjIBnT5NwX0vang"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="flex flex-col gap-gutter-xs">
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Mahsa Karimi</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">Digital Arts Instructor</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Graphic designer, digital illustrator, and contemporary typography specialist bridging classical composition with modern media.
+              </p>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="Keyvan Rastegar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDCsn0v8VeaaaNIG2YTyePwbc3dIJSV2o1f-7STAs28tll9H359ikvzhMbfECBFWhOyVDTkIukIpggdsn84gyw_t919xUTwYYYBZ2XYRQtOcQF6hdXksXG0OB1O9TYx7zvfJzoqlFKF347pQ3hCN8AKXGf4gj5BgHS30g2GnGylz0haRfNILay90t3vBtjuyAI35YUJ4KLbq1ghjjg4xlyNZ0juH-KmbTFMHWEl4IRjvV7tPrHhq3s"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="flex flex-col gap-gutter-xs">
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">Keyvan Rastegar</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">Sculpture Specialist</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Sculptor and ceramic artist guiding students through classical form, clay modeling, and contemporary spatial works.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Testimonials Section -->
+<section class="bg-surface-container-low border-y border-outline-variant py-section" id="testimonials">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            Student Voices
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="5 out of 5 stars" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                "The serene, gallery-like atmosphere at ARTÉ transformed how I see color and composition. Every critique feels thoughtful and personal."
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-brand text-title-md shrink-0">N</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Negar Sharifi</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Contemporary Painting Student</span>
+</div>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="5 out of 5 stars" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                "In the Digital Arts track, I bridged traditional charcoal sketching with professional illustration. The mentorship is unmatched."
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-brand text-title-md shrink-0">A</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Amirhossein Moradi</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Digital Arts Student</span>
+</div>
+</div>
+</article>
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="5 out of 5 stars" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                "Working in the sculpture and ceramics workshop was deeply grounding. You truly feel part of a living fine-art atelier."
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-brand text-title-md shrink-0">S</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Sara Panahi</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">Sculpture Student</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Blog Section -->
+<section class="bg-surface py-section" id="blog">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            ARTÉ Journal
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="How Art Transforms the Way We See the World" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrAdxwaANbdfoKLE8d2VxveAhX0Op2dqquc1wNNvRAql3Wa--aO_Twm2zo1NpSCEtDJNqB1p8w58oqCWy0CYnK6Gve0ALrpQ35Twuz65L-NfmjfkFvuhGIfbeuC2b1siAcVmAYm72lhI0GKhO5wsLcsSxGvrlglcefWZM5AHhHkQ16A3qo1ec7IDT87lTkpX6yEYdpBiQK_pyk6I0BjmB1OprrUUHuQGnxb15ZvZbStL7A"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">How Art Transforms the Way We See the World</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  A philosophical reflection on how visual practice deepens our perception of light, space, and human emotion.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Read More</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</a>
+</footer>
+</article>
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="An Introduction to Modern Art History" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrCL3sQ_yiM4UNwKfb76lYQQnRGbiwF6w35cvJfuAVU4EorHsKckL52IxJQSgK3MQVOB82yV-jHzuLxI5kBHpaYPWwgZj1deiI3fO-Nn0gExMcA-Ibn68LFO1Noyzufu-02xXieo21iXUNgYO9lsR0WTlg6UPq5nv4-uk7VMpIYlkQwWqeE83gUd7GJaOrRUghSkLbfReOpBFq9ICqmEfqEORwYZPGpwrvMfoLgWT3Thxw"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">An Introduction to Modern Art History</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Tracing the pivotal movements of the twentieth century and the emergence of contemporary gallery language.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Read More</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</a>
+</footer>
+</article>
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="From Hand Sketching to Digital Art" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrD9CvVghfegWaDwMnuiMiaQaWmBqSOcxM0LQdoYBt2AAcW4j7IJEHQ4TmKt8Kops7gGTRy-Y5WDo7ul6Q-mcj-VOARdMl443eVYMOSESFBLLg1sgAzwKyDENa2GYYF-9mbqNVT3Ecs5ze5beo-e5Oq0QkbsVBQ8ts3qh56oXx31bQ0YHTt1cbyf-Fr2bxCEe_2JKc91w_hEDwKAjXhMciq4iGp307QMpo9-ORIaNHxKlQ"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-brand text-title-lg text-on-surface" data-design-text-token="title-lg">From Hand Sketching to Digital Art</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  Why classical charcoal and observational drawing remain the strongest foundation for modern digital illustration.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">Read More</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-right fa-icon"></i>
+</a>
+</footer>
+</article>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="bg-surface-container-low border-t border-outline-variant py-section" id="faq">
+<div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 min-w-0 bg-outline"></div>
+<h2 class="font-brand text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            Frequently Asked Questions
+          </h2>
+<div class="h-px flex-1 min-w-0 bg-outline"></div>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors" open="">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors">
+<span class="font-title text-title-md" data-design-text-token="title-md">How can I enroll in ARTÉ classes?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Click "Book an Appointment" in the hero or choose any course from our Services page to submit your preferred schedule and discipline.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors">
+<span class="font-title text-title-md" data-design-text-token="title-md">Do I need prior experience to join a course?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Not at all. Our programs welcome beginners with foundational studios while offering advanced workshops for practicing artists.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors">
+<span class="font-title text-title-md" data-design-text-token="title-md">Are private one-on-one sessions available?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Yes. Alongside small-group workshops, you may request private mentorship sessions with any of our resident instructors.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors">
+<span class="font-title text-title-md" data-design-text-token="title-md">How can I reschedule my booked session?</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Please contact our studio reception at least 24 hours before your scheduled time to arrange a new appointment slot.
+              </p>
+</div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface border-t border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline-variant">
+<div class="flex flex-col items-start gap-gutter-md">
+<div class="bg-primary border border-outline rounded-sm px-4 py-2 inline-flex flex-col items-center">
+<span class="font-brand text-headline-md tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary" data-design-text-token="label-sm">ART &amp; CREATIVE STUDIO</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Contemporary art center and creative academy for specialized instruction, inspiration, and timeless studio craft.
+          </p>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">Quick Links</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#hero">Home</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="services-en.html">Services</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#about">About Us</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#team">Our Team</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#blog">Blog</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="#faq">FAQ</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">Programs</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-en.html">Visual Arts</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-en.html">Sculpture &amp; Crafts</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-en.html">Digital Arts</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors" href="booking-en.html">Art Academy</a></li>
+</ul>
+</div>
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">Contact (Placeholder)</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-location-dot fa-icon"></i>
+<span class="font-body text-body-md">24 Gallery Row, Tehran (Sample Address)</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-phone fa-icon"></i>
+<span class="font-body text-body-md">+98 21 2200 0000</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-envelope fa-icon"></i>
+<span class="font-body text-body-md">info@arte-studio.example</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-variant">
+<p class="font-body text-en-body" data-design-text-token="en-body">© 2026 ARTÉ. All Rights Reserved.</p>
+<p class="font-label text-label-sm" data-design-text-token="label-sm">Contemporary Art &amp; Creative Studio</p>
+</div>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARTÉ | آرتـِه — مرکز هنر و خلاقیت</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+
+
+<link href="CSS/style.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Header / Navigation -->
+<header class="site-header sticky top-0 z-50 bg-surface border-b border-outline"><div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+<!-- Brand Logo (Right in RTL) -->
+<a class="inline-flex items-center gap-gutter-sm group shrink-0" href="#hero">
+<div class="bg-primary border border-outline rounded-sm px-3 py-1.5 flex flex-col items-center justify-center">
+<span class="font-brand text-title-lg tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary opacity-90" data-design-text-token="label-sm">مرکز هنر و خلاقیت</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+</a>
+<!-- Desktop Navigation -->
+<nav aria-label="منوی اصلی" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="font-label text-label-lg text-secondary border-b border-secondary pb-1 transition-colors duration-state-change" href="#hero">
+<span data-design-text-token="label-lg">صفحه اصلی</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="services-fa.html">
+<span data-design-text-token="label-lg">خدمات ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#about">
+<span data-design-text-token="label-lg">درباره ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#team">
+<span data-design-text-token="label-lg">تیم ما</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#blog">
+<span data-design-text-token="label-lg">بلاگ</span>
+</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors duration-state-change" href="#faq">
+<span data-design-text-token="label-lg">سؤالات متداول</span>
+</a>
+</nav>
+<!-- Actions: Language Switcher & Login/Sign Up (Left in RTL) -->
+<div class="flex items-center gap-gutter-md shrink-0">
+<!-- Bilingual Switcher -->
+<div aria-label="انتخاب زبان" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container p-1">
+<span class="font-label text-label-sm bg-primary text-on-primary rounded-full px-2.5 py-1" data-design-text-token="label-sm">فا</span>
+<a class="font-label text-label-sm text-on-surface-variant hover:text-on-surface rounded-full px-2.5 py-1 transition-colors duration-state-change" href="index-en.html">
+<span data-design-text-token="label-sm">EN</span>
+</a>
+</div>
+<!-- Login / Sign Up Button -->
+<!-- COMPONENT: button-with-icon -->
+<a class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-2 hover:bg-on-surface transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-on-surface" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" href="login-fa.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ورود / ثبت نام</span>
+</a>
+<!-- Mobile CSS-only Menu Toggle -->
+<details class="lg:hidden relative">
+<summary aria-label="منو" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container text-on-surface border border-outline hover:border-secondary cursor-pointer list-none">
+<i aria-hidden="true" class="fa-solid fa-bars fa-icon"></i>
+</summary>
+<div class="absolute left-0 mt-gutter-sm w-60 bg-surface-container border border-outline rounded-md p-gutter-md flex flex-col gap-gutter-sm z-50">
+<a class="font-label text-label-lg text-secondary py-1.5 border-b border-outline-variant" href="#hero">صفحه اصلی</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="services-fa.html">خدمات ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#about">درباره ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#team">تیم ما</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#blog">بلاگ</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary py-1.5" href="#faq">سؤالات متداول</a>
+<a class="mt-gutter-xs inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-md py-2 font-label text-label-lg" href="login-fa.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span>ورود / ثبت نام</span>
+</a>
+</div>
+</details>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- B. Hero Section -->
+<section class="relative overflow-hidden bg-surface border-b border-outline-variant" id="hero">
+<div class="relative min-h-[540px] lg:min-h-[620px] flex items-center">
+<!-- Background Gallery Image -->
+<img alt="گالری هنر معاصر آرتــــِـه با مجسمه مرمر کلاسیک و تابلوهای نقاشی" class="absolute inset-0 w-full h-full object-cover object-left" src="Images/arte-hero.jpg"/>
+<!-- Directional Dark Scrim for High-Contrast RTL Readability -->
+<div class="absolute inset-0 bg-gradient-to-l from-surface via-surface/85 to-surface/20"></div>
+<!-- Hero Content -->
+<div class="relative z-10 max-w-7xl mx-auto w-full px-gutter-md md:px-page-margin py-section">
+<div class="max-w-2xl flex flex-col items-start gap-gutter-lg">
+<h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg">
+              جایی که <span class="text-secondary">هنر</span> با تخیل ملاقات می‌کند.
+            </h1>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl" data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg">
+              مرکز هنر و خلاقیت معاصر برای آموزش، الهام و تجربه‌های متفاوت
+            </p>
+<div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+<!-- Primary CTA -->
+<!-- COMPONENT: button-primary -->
+<a class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-3 border border-primary hover:bg-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" href="booking-fa.html">
+<i aria-hidden="true" class="fa-solid fa-calendar-days fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">رزرو نوبت</span>
+</a>
+<!-- Secondary CTA -->
+<!-- COMPONENT: button-secondary -->
+<a class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-surface-container text-on-surface px-gutter-xl py-3 border border-outline hover:border-secondary hover:bg-surface-container-high transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-secondary" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" href="#about">
+<i aria-hidden="true" class="fa-solid fa-circle-info fa-icon"></i>
+<span class="font-label text-label-lg" data-design-text-token="label-lg">بیشتر بدانید</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- D. Our Services Section (Directly below Hero matching reference hierarchy) -->
+<section class="bg-surface py-section" id="services">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<!-- Section Header with Muted Gold Flanking Lines -->
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            خدمات ما
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<!-- 4-Column Service Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+<!-- Service 01 -->
+<!-- COMPONENT: card-interactive -->
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change ease-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-fa.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="هنرهای تجسمی — استودیو نقاشی" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="Images/embedded-image-001.jpg"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-palette fa-icon"></i>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">هنرهای تجسمی</h3>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">نقاشی، طراحی و تصویرسازی</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</div>
+</a>
+<!-- Service 02 -->
+<!-- COMPONENT: card-interactive -->
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change ease-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-fa.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="مجسمه‌سازی و صنایع دستی" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrDU3b3gxD9B4tEqkRnmaRY859LM9i2SUJD3lasw3ydE_-nrbnly8AeLyIcJaFnGaHW3UB_sSvvUe3rAEwglKtbPa6h6L7yZDK6Oja2IsfAkukin4BKjubHPvy-MaxwjK3N8ts1hF_Q42oU17P0dVgQh55X9KodKfmYmQBcDUDcq6MA0KCzULTuYazdjA6hlpHzytdD3wlv99zjAdMMizWpkKuwCgRxIlc0nzIYCRxluKoZJs8IgNgIE-6Ayow"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-screwdriver-wrench fa-icon"></i>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">مجسمه‌سازی و صنایع دستی</h3>
+<p class="font-body text-body-md text-on-surface-variant text-balance" data-design-text-token="body-md">سفالگری، مجسمه‌سازی و هنرهای دستی</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</div>
+</a>
+<!-- Service 03 -->
+<!-- COMPONENT: card-interactive -->
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change ease-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-fa.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="هنرهای دیجیتال" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrBN1sZDImyJ5qOpIkiv8MtH_Z4Dik-N2nIuKG0pfbSn7rvVDTtoXFCXJ2JO4PnRAICKru62dwuLO_KJrB9eWefS8p4gr5yRdE7Xchnkqkg9hJ2vb3nny4eHLHECT_eA08fMoygYFSOWw67VU3J2W3fuUB-SST5a-s18wNCHJbo7a_E7uFI9IqrndDT3GpKniB-yG1XkvkjjDiC1WF2lE_TxNRUiSRxQ8NqQsiHMJmrn0c44Z3HrghdgzIuMC5sD"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-paintbrush fa-icon"></i>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">هنرهای دیجیتال</h3>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">گرافیک، تایپوگرافی و طراحی دیجیتال</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</div>
+</a>
+<!-- Service 04 -->
+<!-- COMPONENT: card-interactive -->
+<a class="group bg-surface-container border border-outline rounded-md overflow-hidden flex flex-col h-full hover:border-secondary transition-colors duration-state-change ease-state-change" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" href="booking-fa.html">
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="آکادمی هنر" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrBw-yKbm25EvMLqOTmcCLEx6CZEVd9TYJ48olFJ73htPm0in4eI0TeVlXBa2lAZ3HgWlO6YEG9a0lQBwzAFitUcxB9uZM5OqZQ5pNqOjII7KKYbLIaUL3rKenWXRi4E5qXbceRr6MCjZD_bLj6pLXGPKLopGxyPfekhM9YwhKknAQzpGyf4YI0YKnkZ7Hu4Gc4b3A9beYkPPk9npceuYUJcbDS4fkSwYjU4xj1zKoeZcM9aXaDUblZzmGfpEDGt"/>
+</div>
+<div class="p-gutter-lg flex flex-col items-center text-center gap-gutter-sm flex-1 justify-between">
+<div class="flex flex-col items-center gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-book-open fa-icon"></i>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">آکادمی هنر</h3>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">تاریخ هنر، نقد هنری و دوره‌های آموزشی</p>
+</div>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</div>
+</a>
+</div>
+</div>
+</section>
+<!-- C. About Us Section -->
+<section class="bg-surface-container-low border-y border-outline-variant py-section" id="about">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+<!-- Copy & Highlights -->
+<div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+<div class="flex items-center gap-gutter-md">
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+              درباره آرتــــِـه
+            </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            آرتــــِـه فضایی برای کشف استعدادها، پرورش خلاقیت و تجربه دنیای بی‌انتهای هنر است. ما با ترکیب آموزش تخصصی، تجربه عملی و نگاه معاصر به هنر، بستری برای رشد هنرمندان و علاقه‌مندان فراهم کرده‌ایم.
+          </p>
+<!-- Three Visual Highlights -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm">
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-graduation-cap fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">آموزش تخصصی</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">سرفصل‌های آکادمیک و اصولی</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-wand-magic-sparkles fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">تجربه خلاقانه</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">کارگاه‌های عملی در آتلیه</p>
+</div>
+<div class="bg-surface-container border border-outline-variant rounded-md p-gutter-md flex flex-col items-start gap-gutter-xs">
+<i aria-hidden="true" class="fa-solid fa-people-group fa-icon"></i>
+<h3 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">همراهی هنرمندان</h3>
+<p class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">هدایت فردی توسط اساتید</p>
+</div>
+</div>
+</div>
+<!-- Artistic Studio Photography -->
+<div class="lg:col-span-6">
+<div class="rounded-md overflow-hidden border border-outline bg-surface-container">
+    <img
+        alt="فضای داخلی استودیو و آتلیه هنر آرتــــِـه"
+        class="w-full aspect-[4/3] object-cover studio-zoom"
+        src="https://lh3.googleusercontent.com/aida/ALJJyrAJbQhYrh6VuSnEdOgaV4CtBO4ZQA9QhJO5jrEUndMinFjVSrSH4ePnqdoNDuQ60H8a0AD83N0bnZA0gXyUsxCA8igxksVyU1PPRuPqNsDksq3p9Z-PbyHHIuxkpvNpUAVBKM9XsenYquoCt0afCjPtQDCzWsm-9htw4sf1eJjRNICCFpaSyf9gK9kG1RJPs9Wi7IbnUwh8hHfDr6JvwsHgX_P-lTVLnIdAJR4uV0A5Z-AgeLRH"
+    />
+</div>
+</div>
+</div>
+</section>
+<!-- E. Our Team Section -->
+<section class="bg-surface py-section" id="team">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            تیم هنری ما
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- Instructor 1 -->
+<!-- COMPONENT: card-elevated -->
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="استاد داریوش فرهادی" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCUwXS-ig_18bL56AGgspLcZhELGUB6rOYhRlF9vJn8r5mv3dq6c3RT6ZhEWMFXuBVusY9cnFGgJOB-jEh2DwxiIqQVn9GcsIvmb4Z2o9paXduA_p7Z7Yc_4vfy699IZ2aFoHqe-nr-p5_cVsktHH2LhRszcoo2N9J2biduFzPnl14GjALY4O57WVh3S40SeO-qhTj4Bn9rzJcmmMHxL8Yp-rzaFvWjVBFfmPihzdwF0H2pjq2W"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="site-header" class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">داریوش فرهادی</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">استاد نقاشی و طراحی</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                پژوهشگر نقاشی معاصر و مدرس طراحی فیگوراتیو با بیش از پانزده سال سابقه تدریس و نمایشگاه‌های فردی.
+              </p>
+</div>
+</article>
+<!-- Instructor 2 -->
+<!-- COMPONENT: card-elevated -->
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="مهسا کریمی" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBzEL8G0OPUYH4MCAJ0jfU2UiL0WxuBX6rgdxa8hBD8EEEP-gfyHlv_dqbx8TU7t83gvBWfbKI1nqBA1kCiGlqw2BTn0Ei9237w7brikFRY7aY0P6IgS4_LBMRwbYI_8tSXd_jI6q-MVcvCyYNcO178ZCgoA8oUmVCuOelIkPgIF_GV1KfMRzIZjiSus7v2mi6oxKc7emIg1dUm1gmkmSbYoXJnKhhe2YMBH4DBjIBnT5NwX0vang"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">مهسا کریمی</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">مدرس هنرهای دیجیتال</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                طراح گرافیک، تصویرساز دیجیتال و مدرس تایپوگرافی معاصر با تمرکز بر ترکیب هنر سنتی و ابزارهای نوین.
+              </p>
+</div>
+</article>
+<!-- Instructor 3 -->
+<!-- COMPONENT: card-elevated -->
+<article class="bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col h-full" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+<img alt="کیوان رستگار" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrA521XMylXATOUIHYZz_ka95QNoGpM9j5Ivz6z4li1eT4wdSgR6Ff-6Z6K-97P0LiJfeAKktKe78VqXzHHi5LonnLQ1BaiYFLvWXHGY0Nz_1nBuyHtEQYrcXprrql3qEkKP-XMKM1NbDEz9xymCXzOsfABqRNZ-eQAOVLwRw0seR3B8VgOV1hAP09ysXngZzzwfryL7mYJy6YQjkrYYO_YibuFH8AGEEq_3BfipyNBuxJAhdizW9YM"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs flex-1">
+<header class="flex flex-col gap-gutter-xs">
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">کیوان رستگار</h3>
+<p class="font-label text-label-lg text-secondary" data-design-text-token="label-lg">متخصص مجسمه‌سازی</p>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                مجسمه‌ساز و هنرمند سرامیک با تجربه خلق آثار حجمی و آموزش تکنیک‌های کلاسیک و معاصر در آتلیه.
+              </p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- F. Testimonials Section -->
+<section class="bg-surface-container-low border-y border-outline-variant py-section" id="testimonials">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            تجربه هنرجویان ما
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- Testimonial 1 -->
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="امتیاز ۵ از ۵" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                «فضای آرام و الهام‌بخش آرتــــِـه باعث شد نگاهم به رنگ و ترکیب‌بندی کاملاً دگرگون شود. همراهی اساتید فوق‌العاده حرفه‌ای است.»
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-title text-title-md shrink-0">ن</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">نگار شریفی</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">هنرجوی نقاشی معاصر</span>
+</div>
+</div>
+</article>
+<!-- Testimonial 2 -->
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="امتیاز ۵ از ۵" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                «در دوره هنرهای دیجیتال توانستم از طراحی دستی به تصویرسازی حرفه‌ای برسم. کیفیت آموزش و نقد آثار در کلاس‌ها بی‌نظیر بود.»
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-title text-title-md shrink-0">ا</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">امیرحسین مرادی</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">هنرجوی هنرهای دیجیتال</span>
+</div>
+</div>
+</article>
+<!-- Testimonial 3 -->
+<article class="bg-surface-container border border-outline-variant rounded-md p-gutter-lg flex flex-col justify-between gap-gutter-md h-full">
+<div class="flex flex-col gap-gutter-md">
+<div aria-label="امتیاز ۵ از ۵" class="flex items-center gap-1 text-secondary">
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+<i aria-hidden="true" class="fa-solid fa-star fa-icon"></i>
+</div>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                «کارگاه مجسمه‌سازی و سفالگری برای من تجربه‌ای عمیق و آرامش‌بخش بود. اینجا حس واقعی یک گالری و آتلیه زنده را دارید.»
+              </p>
+</div>
+<div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+<div class="w-10 h-10 rounded-full bg-primary border border-outline flex items-center justify-center text-on-primary font-title text-title-md shrink-0">س</div>
+<div class="flex flex-col">
+<span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">سارا پناهی</span>
+<span class="font-label text-label-sm text-secondary" data-design-text-token="label-sm">هنرجوی مجسمه‌سازی</span>
+</div>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- G. Blog Section -->
+<section class="bg-surface py-section" id="blog">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            مجله هنری آرتــــِـه
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+<!-- Article 1 -->
+<!-- COMPONENT: card-action -->
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors duration-state-change" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="چگونه هنر نگاه ما به جهان را تغییر می‌دهد؟" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrAdxwaANbdfoKLE8d2VxveAhX0Op2dqquc1wNNvRAql3Wa--aO_Twm2zo1NpSCEtDJNqB1p8w58oqCWy0CYnK6Gve0ALrpQ35Twuz65L-NfmjfkFvuhGIfbeuC2b1siAcVmAYm72lhI0GKhO5wsLcsSxGvrlglcefWZM5AHhHkQ16A3qo1ec7IDT87lTkpX6yEYdpBiQK_pyk6I0BjmB1OprrUUHuQGnxb15ZvZbStL7A"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">چگونه هنر نگاه ما به جهان را تغییر می‌دهد؟</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  نگاهی فلسفی و زیبایی‌شناسانه به نقش تجربه هنری در درک عمیق‌تر فضا، نور و احساسات انسانی.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors duration-state-change" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ادامه مطلب</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</a>
+</footer>
+</article>
+<!-- Article 2 -->
+<!-- COMPONENT: card-action -->
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors duration-state-change" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="آشنایی با تاریخ هنر مدرن" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrBnhUQhUMMVNzu38LwJRP_5sYJcQcNp8chUHOs52Uq8e76_Z_TOT36Eu3--gKu22iAf-_XWVviXXJoLvtwXf6WW4Dqoe45uFG2DP1FGFMr5huscf7XwrvGFnOXD-CJXmkjKRAtTbs2gTKHYZJ6HJ1XjiK0kWfijEx2XjKwBt9nS-W5PVoYhJ7UnPWNVgtQiXXmkDtv2NBSfhRPH0U4Xa_o8ErIM3tpyZrYjF8KQ9FvtVw"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">آشنایی با تاریخ هنر مدرن</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  مروری بر جریان‌های تحول‌آفرین قرن بیستم و چگونگی شکل‌گیری زبان بصری هنر معاصر در گالری‌های جهان.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors duration-state-change" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ادامه مطلب</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</a>
+</footer>
+</article>
+<!-- Article 3 -->
+<!-- COMPONENT: card-action -->
+<article class="group bg-surface-container border border-outline-variant rounded-md overflow-hidden flex flex-col justify-between h-full hover:border-outline transition-colors duration-state-change" data-component-id="card-action" data-component-type="card" data-component-variant="action">
+<div>
+<div class="aspect-video w-full overflow-hidden bg-surface-container-low">
+<img alt="از طراحی دستی تا هنر دیجیتال" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" src="https://lh3.googleusercontent.com/aida/ALJJyrB6HtGetsrCJGOS1xQstkJWjRmAR2PUSKpBHmu4yoy2ZdKuiJ1yOqH5SmpWLKhCBvSfBsr9v9AmnZSsyZW5Rh4cbfNIzwBzchqTiAaogxZqtCgfAOaTN_nvYkm0x-Dq8DhevZyFCIWxWuBC25kG6QN5GHAMTtPY1AJXd-IEQWsA3EPK8OvWyo8OIfxhmCEdBqfPhbEEQdrsUUx0a0L8Sx8LhIuGGIndlQUciZUsVK8M2A"/>
+</div>
+<div class="p-gutter-lg flex flex-col gap-gutter-xs">
+<header>
+<h3 class="font-title text-title-lg text-on-surface" data-design-text-token="title-lg">از طراحی دستی تا هنر دیجیتال</h3>
+</header>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                  چگونه مبانی طراحی کلاسیک با ذغال و مداد می‌تواند پایه قدرتمندی برای خلق آثار تصویرسازی دیجیتال باشد.
+                </p>
+</div>
+</div>
+<footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<a class="inline-flex items-center gap-gutter-xs text-secondary hover:text-on-surface transition-colors duration-state-change" href="#blog">
+<span class="font-label text-label-lg" data-design-text-token="label-lg">ادامه مطلب</span>
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+</a>
+</footer>
+</article>
+</div>
+</div>
+</section>
+<!-- H. FAQ Section -->
+<section class="bg-surface-container-low border-t border-outline-variant py-section" id="faq">
+<div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex items-center gap-gutter-lg">
+<div class="h-px flex-1 bg-outline"></div>
+<h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface shrink-0" data-design-text-token="headline-lg">
+            سؤالات متداول
+          </h2>
+<div class="h-px flex-1 bg-outline"></div>
+</div>
+<!-- COMPONENT: accordion-group -->
+<div class="flex flex-col gap-gutter-md" data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group">
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors duration-state-change" open="">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors duration-state-change">
+<span class="font-title text-title-md" data-design-text-token="title-md">چگونه می‌توانم در کلاس‌های آرتــــِـه ثبت‌نام کنم؟</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                می‌توانید از طریق دکمه «رزرو نوبت» در بالای صفحه یا انتخاب هر یک از دوره‌ها در بخش خدمات، فرم درخواست خود را تکمیل کنید تا همکاران ما زمان جلسه مشاوره یا کلاس را با شما هماهنگ کنند.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors duration-state-change">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors duration-state-change">
+<span class="font-title text-title-md" data-design-text-token="title-md">آیا برای شرکت در دوره‌ها به تجربه قبلی نیاز دارم؟</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                خیر؛ دوره‌های آرتــــِـه در سطوح مقدماتی تا پیشرفته طراحی شده‌اند. هنرجویان تازه‌کار با مبانی پایه شروع می‌کنند و هنرمندان باسابقه می‌توانند در کارگاه‌های تخصصی شرکت کنند.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors duration-state-change">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors duration-state-change">
+<span class="font-title text-title-md" data-design-text-token="title-md">آیا امکان شرکت در جلسات خصوصی وجود دارد؟</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                بله، علاوه بر کارگاه‌های گروهی با ظرفیت محدود، امکان رزرو جلسات خصوصی و منتورینگ فردی با هر یک از اساتید مجموعه وجود دارد.
+              </p>
+</div>
+</details>
+<details class="group bg-surface-container border border-outline-variant rounded-md open:border-outline transition-colors duration-state-change">
+<summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none text-on-surface hover:text-secondary transition-colors duration-state-change">
+<span class="font-title text-title-md" data-design-text-token="title-md">چگونه می‌توانم زمان رزرو خود را تغییر دهم؟</span>
+<i aria-hidden="true" class="fa-solid fa-chevron-down fa-icon"></i>
+</summary>
+<div class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant">
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                حداقل ۲۴ ساعت پیش از زمان جلسه، می‌توانید از طریق تماس تلفنی با دفتر پذیرش آرتــــِـه یا ارسال پیام در صفحه رزرو، زمان جدید خود را هماهنگ نمایید.
+              </p>
+</div>
+</details>
+</div>
+</div>
+</section>
+</main>
+<!-- I. Footer -->
+<footer id="footer" class="bg-surface border-t border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline-variant">
+<!-- Brand & Short Description -->
+<div class="flex flex-col items-start gap-gutter-md">
+<div class="bg-primary border border-outline rounded-sm px-4 py-2 inline-flex flex-col items-center">
+<span class="font-brand text-headline-md tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary" data-design-text-token="label-sm">مرکز هنر و خلاقیت</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+<p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            مرکز هنر و خلاقیت معاصر؛ فضایی برای آموزش تخصصی، الهام و خلق آثار ماندگار.
+          </p>
+</div>
+<!-- Quick Links -->
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">دسترسی سریع</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="#hero">صفحه اصلی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="services-fa.html">خدمات ما</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="#about">درباره ما</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="#team">تیم ما</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="#blog">بلاگ</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="#faq">سؤالات متداول</a></li>
+</ul>
+</div>
+<!-- Services Links -->
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">دوره‌ها و خدمات</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="booking-fa.html">هنرهای تجسمی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="booking-fa.html">مجسمه‌سازی و صنایع دستی</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="booking-fa.html">هنرهای دیجیتال</a></li>
+<li><a class="font-body text-body-md text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" href="booking-fa.html">آکادمی هنر</a></li>
+</ul>
+</div>
+<!-- Contact Information (Placeholder Details) & Socials -->
+<div class="flex flex-col gap-gutter-md">
+<h3 class="font-title text-title-md text-secondary" data-design-text-token="title-md">اطلاعات تماس (نمونه)</h3>
+<ul class="flex flex-col gap-gutter-sm">
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-location-dot fa-icon"></i>
+<span class="font-body text-body-md" data-design-text-token="body-md">تهران، خیابان فرشته، پلاک ۲۴ (آدرس نمونه)</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-phone fa-icon"></i>
+<span class="font-body text-body-md" data-design-text-token="body-md" dir="ltr">021-2200-0000</span>
+</li>
+<li class="flex items-center gap-gutter-sm text-on-surface-variant">
+<i aria-hidden="true" class="fa-solid fa-envelope fa-icon"></i>
+<span class="font-body text-body-md" data-design-text-token="body-md" dir="ltr">info@arte-studio.example</span>
+</li>
+</ul>
+<!-- Social Icons -->
+<div class="flex items-center gap-gutter-sm pt-gutter-xs">
+<a aria-label="اینستاگرام" class="w-9 h-9 rounded-full border border-outline-variant bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary transition-colors duration-state-change" href="#footer">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"></path></svg>
+</a>
+<a aria-label="تلگرام" class="w-9 h-9 rounded-full border border-outline-variant bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary transition-colors duration-state-change" href="#footer">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"></path></svg>
+</a>
+<a aria-label="یوتیوب" class="w-9 h-9 rounded-full border border-outline-variant bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-secondary hover:border-secondary transition-colors duration-state-change" href="#footer">
+<svg aria-hidden="true" class="w-4 h-4 fill-current" viewbox="0 0 24 24"><path d="M10 15l5.19-3L10 9v6m11.56-7.83c.13.47.22 1.1.28 1.9.07.8.1 1.49.1 2.09L22 12c0 2.19-.16 3.8-.44 4.83-.25.9-.83 1.48-1.73 1.73-.47.13-1.33.22-2.65.28-1.3.07-2.49.1-3.59.1L12 19c-4.19 0-6.8-.16-7.83-.44-.9-.25-1.48-.83-1.73-1.73-.13-.47-.22-1.1-.28-1.9-.07-.8-.1-1.49-.1-2.09L2 12c0-2.19.16-3.8.44-4.83.25-.9.83-1.48 1.73-1.73.47-.13 1.33-.22 2.65-.28 1.3-.07 2.49-.1 3.59-.1L12 5c4.19 0 6.8.16 7.83.44.9.25 1.48.83 1.73 1.73z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+<!-- Copyright -->
+<div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-variant">
+<p class="font-body text-en-body" data-design-text-token="en-body" dir="ltr">© 2026 ARTÉ. All Rights Reserved.</p>
+<p class="font-label text-label-sm" data-design-text-token="label-sm">طراحی‌شده برای مرکز هنر و خلاقیت آرتــــِـه</p>
+</div>
+</div>
+</footer>
+</body></html>

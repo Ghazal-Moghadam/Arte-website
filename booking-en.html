@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARTÉ — Book an Appointment</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+
+
+<link href="CSS/style.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Header -->
+<header class="site-header" class="sticky top-0 z-50 bg-surface border-b border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+<a class="inline-flex items-center gap-gutter-sm shrink-0" href="index-en.html">
+<div class="bg-primary border border-outline rounded-sm px-3 py-1.5 flex flex-col items-center justify-center">
+<span class="font-brand text-title-lg tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary opacity-90">ART &amp; CREATIVE STUDIO</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+</a>
+<nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="index-en.html">Home</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="services-en.html">Services</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="index-en.html#about">About Us</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="index-en.html#team">Our Team</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="index-en.html#blog">Blog</a>
+<a class="font-label text-label-lg text-on-surface hover:text-secondary pb-1 transition-colors" href="index-en.html#faq">FAQ</a>
+</nav>
+<div class="flex items-center gap-gutter-md shrink-0">
+<div aria-label="Language Switcher" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container p-1">
+<a class="font-label text-label-sm text-on-surface-variant hover:text-on-surface rounded-full px-2.5 py-1 transition-colors" href="booking-fa.html">فا</a>
+<span class="font-label text-label-sm bg-primary text-on-primary rounded-full px-2.5 py-1">EN</span>
+</div>
+<a class="hidden sm:inline-flex items-center justify-center gap-gutter-sm rounded-full bg-secondary text-on-secondary px-gutter-lg py-2 hover:bg-on-surface transition-colors" href="login-en.html">
+<i aria-hidden="true" class="fa-solid fa-user fa-icon"></i>
+<span class="font-label text-label-lg">Login / Sign Up</span>
+</a>
+</div>
+</div>
+</header>
+<main class="flex-1 py-section bg-surface-container-low">
+<div class="max-w-4xl mx-auto px-gutter-md md:px-page-margin flex flex-col gap-gutter-xl">
+<div class="flex flex-col items-center text-center gap-gutter-sm">
+<span class="font-label text-label-lg text-secondary">STUDIO RESERVATIONS</span>
+<h1 class="font-brand text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+          Book an Appointment
+        </h1>
+<p class="font-body text-body-lg text-on-surface-variant text-pretty">
+          Complete the form below to begin your artistic journey at ARTÉ.
+        </p>
+</div>
+<div class="bg-surface-container border border-outline rounded-md p-gutter-lg md:p-gutter-xl">
+<form action="#booking-submitted" class="flex flex-col gap-gutter-lg" method="get">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-full-name">
+<span>Full Name</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-full-name" name="fullName" placeholder="e.g. Sara Mohammadi" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-phone">
+<span>Phone Number</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<input
+    class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface text-right placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change"
+    dir="ltr"
+    id="phone"
+    name="phone"
+    placeholder="09120000000"
+    required
+    type="tel"
+    inputmode="numeric"
+    pattern="[0-9]+"
+    title="Enter Only Numbers" />
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-email">
+<span>Email Address</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-email" name="email" placeholder="name@example.com" required="" type="email"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-service">
+<span>Select Service</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<select class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-service" name="service" required="">
+<option disabled="" selected="" value="">Choose a discipline</option>
+<option value="visual-arts">Visual Arts</option>
+<option value="sculpture">Sculpture &amp; Crafts</option>
+<option value="digital-art">Digital Arts</option>
+<option value="art-academy">Art Academy</option>
+</select>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-instructor">
+<span>Select Instructor</span>
+<span class="text-on-surface-variant text-label-sm">(Optional)</span>
+</label>
+<select class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-instructor" name="instructor">
+<option value="">No preference — Assign by ARTÉ</option>
+<option value="farhadi">Dariush Farhadi (Master of Painting &amp; Drawing)</option>
+<option value="karimi">Mahsa Karimi (Digital Arts Instructor)</option>
+<option value="rastegar">Keyvan Rastegar (Sculpture Specialist)</option>
+</select>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-date">
+<span>Preferred Date</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-date" name="date" required="" type="date"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-time">
+<span>Preferred Time</span>
+<span class="text-secondary text-label-sm">* Required</span>
+</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-time" name="time" required="" type="time"/>
+</div>
+</div>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface flex items-center gap-gutter-xs" for="en-notes">
+<span>Additional Notes</span>
+<span class="text-on-surface-variant text-label-sm">(Optional)</span>
+</label>
+<textarea class="w-full rounded bg-surface border border-outline-variant p-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors" id="en-notes" name="notes" placeholder="Share your experience level, artistic goals, or scheduling notes..." rows="4"></textarea>
+</div>
+<div class="pt-gutter-xs flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+<p class="font-label text-label-sm text-on-surface-variant">
+              Your details remain private and are used solely for studio scheduling (educational demonstration form).
+            </p>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-3.5 border border-primary hover:bg-primary-container transition-colors shrink-0" type="submit">
+<i aria-hidden="true" class="fa-solid fa-circle-check fa-icon"></i>
+<span class="font-label text-label-lg">Submit Booking Request</span>
+</button>
+</div>
+</form>
+<div id="booking-submitted" class="booking-success-message" role="status">Your demo booking request has been submitted. This website is not connected to a booking system.</div>
+
+</div>
+</div>
+</main>
+<footer class="bg-surface border-t border-outline">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-on-surface-variant">
+<p class="font-body text-en-body">© 2026 ARTÉ. All Rights Reserved.</p>
+<p class="font-label text-label-sm">Contemporary Art &amp; Creative Studio</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" dir="ltr" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ARTÉ — Welcome Back</title>
+<link rel="icon" type="image/svg+xml" href="Images/favicon.svg">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+
+
+<link href="CSS/style.css" rel="stylesheet"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet"/></head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-[1024px] flex flex-col relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="fixed inset-0 z-0 pointer-events-none">
+<img alt="" class="w-full h-full object-cover opacity-20" src="Images/embedded-image-007.jpg"/>
+<div class="absolute inset-0 bg-surface/85"></div>
+</div>
+<header class="site-header" class="relative z-10 border-b border-outline-variant bg-surface/95">
+<div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+<a class="inline-flex items-center gap-gutter-sm shrink-0" href="index-en.html">
+<div class="bg-primary border border-outline rounded-sm px-3 py-1.5 flex flex-col items-center justify-center">
+<span class="font-brand text-title-lg tracking-widest text-on-primary leading-none">ARTÉ</span>
+<span class="font-label text-label-sm text-on-primary opacity-90" data-design-text-token="label-sm">ART &amp; CREATIVE STUDIO</span>
+<span class="font-brand text-label-sm text-on-primary tracking-widest leading-none opacity-90">EST. 2026</span>
+</div>
+</a>
+<div class="flex items-center gap-gutter-md shrink-0">
+<div aria-label="Language Switcher" class="inline-flex items-center rounded-full border border-outline-variant bg-surface-container p-1">
+<a class="font-label text-label-sm text-on-surface-variant hover:text-on-surface rounded-full px-2.5 py-1 transition-colors duration-state-change" href="login-fa.html">
+<span data-design-text-token="label-sm">فا</span>
+</a>
+<span class="font-label text-label-sm bg-surface-container-high text-secondary border border-outline rounded-full px-2.5 py-1" data-design-text-token="label-sm">EN</span>
+</div>
+<a aria-label="Back to Home" class="inline-flex items-center gap-gutter-xs rounded-full border border-outline px-3 sm:px-gutter-md py-2 font-label text-label-lg text-on-surface hover:border-secondary hover:text-secondary transition-colors duration-state-change" href="index-en.html">
+<i aria-hidden="true" class="fa-solid fa-arrow-left fa-icon"></i>
+<span class="hidden sm:inline" data-design-text-token="label-lg">Back to Home</span>
+</a>
+</div>
+</div>
+</header>
+<main class="relative z-10 flex-1 flex items-center justify-center py-section px-gutter-md">
+<section class="w-full max-w-md bg-surface-container border border-outline rounded-md p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+<div class="flex flex-col items-center text-center gap-gutter-xs border-b border-outline-variant pb-gutter-md">
+<i aria-hidden="true" class="fa-solid fa-right-to-bracket fa-icon"></i>
+<h1 class="font-brand text-headline-lg-mobile md:text-headline-md text-on-surface" data-design-text-token="headline-lg">
+          Welcome Back
+        </h1>
+<p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+          Sign in to your ARTÉ studio and academy account.
+        </p>
+</div>
+<form action="index-en.html" class="flex flex-col gap-gutter-md" method="get">
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface" for="en-login-id">Username or Email</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="en-login-id" name="username" placeholder="name@example.com" required="" type="text"/>
+</div>
+<div class="flex flex-col gap-gutter-xs">
+<label class="font-label text-label-lg text-on-surface" for="en-login-password">Password</label>
+<input class="w-full h-12 rounded bg-surface border border-outline-variant px-gutter-md text-on-surface placeholder-on-surface-variant focus:border-secondary focus:ring-1 focus:ring-secondary transition-colors duration-state-change" id="en-login-password" name="password" placeholder="••••••••" required="" type="password"/>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-gutter-sm pt-gutter-xs">
+<label class="inline-flex items-center gap-gutter-xs cursor-pointer">
+<input class="rounded-sm bg-surface border-outline-variant text-primary focus:ring-secondary" name="remember" type="checkbox"/>
+<span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Remember Me</span>
+</label>
+<a class="font-label text-label-sm text-secondary hover:text-on-surface transition-colors duration-state-change" href="#forgot-password-message">
+            Forgot Password?
+          </a>
+</div>
+<div id="forgot-password-message" class="forgot-password-message" role="status">
+  Password recovery is not available in this demo version of the website.
+</div>
+<a href="index-en.html"
+   class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary text-on-primary px-gutter-xl py-3 border border-primary hover:bg-primary-container transition-colors duration-state-change">
+    <span class="font-label text-label-lg">Login</span>
+</a>
+
+</form>
+<div class="pt-gutter-md border-t border-outline-variant text-center">
+<a class="font-label text-label-lg text-secondary hover:text-on-surface transition-colors duration-state-change" href="signup-en.html">
+          Don't have an account? Sign Up
+        </a>
+</div>
+</section>
+</main>
+</body></html>
